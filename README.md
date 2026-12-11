@@ -5,7 +5,7 @@ An AI-powered web platform designed to help analyze crime records, identify rela
 ## 🔗 Project Links
 
 - 🌐 **Live Application:** [https://ai-powered-criminal-network-frontend.vercel.app/](https://ai-powered-criminal-network-fronten.vercel.app/)
-- 💻 **GitHub Repository:** https://github.com/akshayh0/AI-POWERED-CRIMINAL-NETWORK-ANALYSIS-SYSTEM
+- 💻 **GitHub Repository:** https://github.com/akshaycpdev/ai-powered-criminal-network-analysis
 - 📄 **Project Report:** `documents/AI_Criminal_Network_Analysis_Report.pdf`
 - 📊 **Seminar PPT:** `documents/AI_Criminal_Network_Analysis_Seminar.pptx`
 
@@ -341,7 +341,7 @@ AI-POWERED-CRIMINAL-NETWORK-ANALYSIS-SYSTEM/
 ## 1. Clone the Repository
 
 ```bash
-git clone https://github.com/akshayh0/AI-POWERED-CRIMINAL-NETWORK-ANALYSIS-SYSTEM.git
+git clone https://github.com/akshaycpdev/ai-powered-criminal-network-analysis.git
 ```
 
 ```bash
@@ -552,7 +552,7 @@ Possible future improvements include:
 
 # 👨‍💻 Author
 
-**Akshay H** **Omkar KS**
+**Akshay C P** **Omkar KS**
 
 Artificial Intelligence & Machine Learning and ISE
 Alva's Institute of Engineering & Technology
