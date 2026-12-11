@@ -552,7 +552,7 @@ Possible future improvements include:
 
 # 👨‍💻 Author
 
-**Akshay C P** **Omkar KS**
+**Akshay C P**
 
 Artificial Intelligence & Machine Learning and ISE
 Alva's Institute of Engineering & Technology
